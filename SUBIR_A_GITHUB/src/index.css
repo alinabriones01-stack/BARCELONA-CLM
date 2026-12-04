@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bsc-yellow: #FFD100;
+  --color-bsc-yellow-hover: #F2C400;
+  --color-bsc-yellow-soft: #FFF8D6;
+  --color-bsc-black: #111318;
+  --color-bsc-charcoal: #1B1E26;
+  --color-bsc-red: #C8102E;
+  --color-bsc-blue: #0A2E5C;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: #F6F7F9;
+    color: #111318;
+  }
+}
+
+/* Custom subtle scrollbars for legal workspace */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
